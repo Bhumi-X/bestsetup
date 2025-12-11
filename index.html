@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ads expert se judo</title>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '693123659939820');
+    fbq('track', 'PageView');
+    </script>
+
+    <noscript>
+        <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=693123659939820&ev=PageView&noscript=1"/>
+    </noscript>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 350px;
+            width: 100%;
+            padding: 20px;
+            background: #111;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        }
+        .profile-img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+            border: 3px solid #00c3ff;
+            object-fit: cover;
+        }
+        h2 {
+            font-size: 1.5em;
+            color: #00c3ff;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            font-size: 0.9em;
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+        .timer-box {
+            background-color: #000;
+            padding: 15px 10px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #333;
+        }
+        .timer-label {
+            font-size: 0.8em;
+            color: #aaa;
+            margin-bottom: 5px;
+        }
+        #countdown {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #00ff00;
+            font-family: monospace;
+        }
+        .cta-button {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: bold;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-bottom: 20px;
+        }
+        .cta-button:hover {
+            background-color: #0056b3;
+        }
+        .description p {
+            font-size: 0.9em;
+            color: #999;
+            line-height: 1.4;
+            border-top: 1px dashed #333;
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="https://www.dropbox.com/scl/fi/za4qjd68edm8z3igvtbiz/meta.jpg?rlkey=6ltcss8tm8at75kul5i2n32qm&st=05nsabep&raw=1" alt="Profile Image" class="profile-img">
+
+    <h2>META SETUP</h2>
+    <p class="subtitle">Number 1 Trusted SETUP WALA</p>
+
+    <div class="timer-box">
+        <p class="timer-label">Time Remaining to Join Live:</p>
+        <div id="countdown">00:59</div>
+        <p class="timer-label">Seconds Left</p>
+    </div>
+
+    <a id="joinButton" href="#" class="cta-button" target="_blank">CONTACT JOIN THE CHANNEL NOW</a>
+
+    <div class="description">
+        <p>Join serious cricket lovers who rely on sharp, data-backed breakdowns before every big game!</p>
+        <p>First build trust, then play like a professional!</p>
+    </div>
+</div>
+<script>
+    let timeLeft = 59;
+    const countdownElement = document.getElementById('countdown');
+    const joinButton = document.getElementById('joinButton');
+    const telegramLink = "https://t.me/+YyQDhAE8XwA2ODk1";
+
+    joinButton.href = telegramLink;
+
+    function updateTimer() {
+        if (timeLeft >= 0) {
+            countdownElement.textContent = '00:' + String(timeLeft).padStart(2, '0');
+            timeLeft--;
+        } else {
+            clearInterval(timerInterval);
+            countdownElement.textContent = 'TIME UP!';
+            countdownElement.style.color = '#ff4d4d';
+            joinButton.textContent = 'JOIN NOW (Last Chance)';
+        }
+    }
+
+    const timerInterval = setInterval(updateTimer, 1000);
+    updateTimer();
+</script>
+
+</body>
+</html>
